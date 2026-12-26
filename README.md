@@ -309,6 +309,7 @@ Give this page a star, so you can find it again and others can find it too. Did 
 - [Shopify Speed Checklist](https://github.com/ckgiri/shopify-speed-checklist)
 - [Magento to Shopify](https://github.com/ckgiri/magento-to-shopify)
 - [Shopify Comparisons](https://github.com/ckgiri/shopify-comparisons)
+- [SaaS Launch Checklist](https://github.com/ckgiri/saas-launch-checklist)
 
 ## License
 
